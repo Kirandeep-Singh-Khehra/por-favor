@@ -26,7 +26,7 @@ _install() {
     sudo install \
         -o porfavor-run \
         -g docker \
-        -m 6555 \
+        -m 6111 \
         "${BUILD_DIR}"/por-favor \
         "${INSTALL_PATH}"/por-favor
 
